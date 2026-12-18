@@ -23,7 +23,5 @@
 <h3 align="center"> Follow me on </h4>
 
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://jsdelivr.net" alt="LinkedIn" height="30" width="30" />
-  </a>
+<a href="https://www.linkedin.com/in/krzysztof-sendecki-1bba2b224/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="@enis.necipoglu" height="30" width="30" /></a>
 </p>
