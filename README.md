@@ -2,12 +2,14 @@
 <p align="center" font size= "16"> Hello There, I'm Krzysztof </p>
 <hr />
 
-<p align="center"> Hi, I'm Krzysztof 👋
+<p align="center"> ### Hi, I'm Krzysztof 👋
 
-I'm a Computer Science graduate from the University of Illinois Chicago (B.S. '23) focused on backend development, cloud infrastructure, and workflow automation.
-• Currently: Building internal financial-aid automation tools and preparing for graduate study in distributed systems and ML infrastructure.
-• Tech Stack: Python, C#, Java, SQL, Azure Functions, Terraform, Flask, and React.
-• Featured Work: Cloud REST APIs, infrastructure-as-code deployments, OCR-to-calendar pipelines, and data-processing utilities.</p>
+I'm a Computer Science graduate from the University of Illinois Chicago (B.S. '23) focused on **backend development, cloud infrastructure, and workflow automation**.
+
+- **Currently:** Building internal financial-aid automation tools and preparing for graduate study in **distributed systems and ML infrastructure**.
+- **Tech Stack:** Python, C#, Java, SQL, Azure Functions, Terraform, Flask, and React.
+- **Featured Work:** Cloud REST APIs, infrastructure-as-code deployments, OCR-to-calendar pipelines, and data-processing utilities.
+</p>
 <hr />
 
 <p align="center">
